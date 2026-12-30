@@ -1,6 +1,6 @@
-# Final Four Swap
+# Tennis Mix
 
-Live scores and standings for a 15-player tennis afternoon: one court, changing partners, and a final four.
+Live scores and standings for a 15-player tennis afternoon on one court. Partners change every match, everyone plays the same number of matches, and the hosts choose how the winners are decided.
 
 Open the site: https://wahyudamarj.github.io/final-four-swap/
 
